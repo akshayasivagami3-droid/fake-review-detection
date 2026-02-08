@@ -1,0 +1,11 @@
+review_text,label
+"This product is amazing and works perfectly",0
+"Very good quality and worth the money",0
+"I really liked this product",0
+"Excellent product highly recommended",0
+"Totally satisfied with this purchase",0
+"Worst product ever waste of money",1
+"This is a fake review trust me",1
+"Do not buy this product at all",1
+"Seller forced me to write this review",1
+"Product is useless and horrible",1
